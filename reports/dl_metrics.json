@@ -1,0 +1,117 @@
+{
+  "dataset_source": "synthetic_fallback",
+  "backbone": "mobilenet_v2",
+  "num_classes": 8,
+  "class_names": [
+    "Corn_(maize)___Common_rust_",
+    "Corn_(maize)___healthy",
+    "Potato___Early_blight",
+    "Potato___healthy",
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___healthy"
+  ],
+  "train_samples": 223,
+  "val_samples": 49,
+  "test_samples": 48,
+  "epochs_trained": 5,
+  "test_loss": 0.1803,
+  "test_accuracy": 0.8958,
+  "test_macro_f1": 0.8889,
+  "history": {
+    "train_loss": [
+      1.6114,
+      0.6692,
+      0.2965,
+      0.2377,
+      0.1912
+    ],
+    "train_acc": [
+      0.5874,
+      0.861,
+      0.9013,
+      0.8834,
+      0.9283
+    ],
+    "val_loss": [
+      1.2298,
+      0.3782,
+      0.199,
+      0.1718,
+      0.168
+    ],
+    "val_acc": [
+      0.8367,
+      0.8571,
+      0.898,
+      0.898,
+      0.9184
+    ],
+    "val_f1_macro": [
+      0.8273,
+      0.8444,
+      0.8951,
+      0.8951,
+      0.9143
+    ]
+  },
+  "per_class_metrics": [
+    {
+      "class_name": "Corn_(maize)___Common_rust_",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 6
+    },
+    {
+      "class_name": "Corn_(maize)___healthy",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 6
+    },
+    {
+      "class_name": "Potato___Early_blight",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 6
+    },
+    {
+      "class_name": "Potato___healthy",
+      "precision": 0.5556,
+      "recall": 0.8333,
+      "f1_score": 0.6667,
+      "support": 6
+    },
+    {
+      "class_name": "Tomato___Bacterial_spot",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 6
+    },
+    {
+      "class_name": "Tomato___Early_blight",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 6
+    },
+    {
+      "class_name": "Tomato___Late_blight",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 6
+    },
+    {
+      "class_name": "Tomato___healthy",
+      "precision": 0.6667,
+      "recall": 0.3333,
+      "f1_score": 0.4444,
+      "support": 6
+    }
+  ]
+}

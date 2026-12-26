@@ -1,0 +1,5 @@
+policy,mean_reward,std_reward,mean_water_mm,std_water_mm,mean_healthy_day_pct,water_saved_vs_fixed_pct
+Fixed Schedule,71.27,66.16,480.0,0.0,42.2,0.0
+Threshold Rule,152.82,9.91,388.08,61.76,70.81,19.15
+DQN,177.86,7.92,386.64,58.9,85.65,19.45
+PPO,177.1,7.73,383.16,61.48,85.16,20.17

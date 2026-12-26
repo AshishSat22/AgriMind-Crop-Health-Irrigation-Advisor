@@ -1,0 +1,22 @@
+{
+  "latency_ms": {
+    "crop_recommender_ms": 40.03,
+    "disease_cnn_no_gradcam_ms": 19.98,
+    "disease_cnn_with_gradcam_ms": 35.87,
+    "intent_classifier_ms": 0.71,
+    "faiss_rag_retrieval_ms": 12.99,
+    "rl_ppo_action_ms": 0.57,
+    "agent_crop_offline_ms": 65.21,
+    "agent_disease_offline_ms": 54.54
+  },
+  "robustness": {
+    "orig_pred": "Corn_(maize)___Common_rust_",
+    "orig_conf": 0.9822,
+    "blur_pred": "Tomato___Late_blight",
+    "blur_conf": 0.1722,
+    "noisy_pred": "Corn_(maize)___healthy",
+    "noisy_conf": 0.2493,
+    "oob_crop_pred": "apple",
+    "oob_crop_conf": 0.19
+  }
+}

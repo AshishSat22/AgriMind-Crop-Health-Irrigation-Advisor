@@ -1,0 +1,9 @@
+class_name,precision,recall,f1_score,support
+Corn_(maize)___Common_rust_,1.0,1.0,1.0,6
+Corn_(maize)___healthy,1.0,1.0,1.0,6
+Potato___Early_blight,1.0,1.0,1.0,6
+Potato___healthy,0.5556,0.8333,0.6667,6
+Tomato___Bacterial_spot,1.0,1.0,1.0,6
+Tomato___Early_blight,1.0,1.0,1.0,6
+Tomato___Late_blight,1.0,1.0,1.0,6
+Tomato___healthy,0.6667,0.3333,0.4444,6

@@ -1,0 +1,190 @@
+{
+  "toc_pages": {
+    "EXECUTIVE SUMMARY": "1",
+    "INTRODUCTION": "3",
+    "SYSTEM OVERVIEW": "6",
+    "ARCHITECTURAL DESIGN": "9",
+    "CORE FEATURES IMPLEMENTED": "16",
+    "DEVELOPMENT PROCESS AND METHODOLOGIES": "27",
+    "TESTING AND QUALITY ASSURANCE": "31",
+    "ROADMAP FOR FUTURE IMPROVEMENTS": "35",
+    "CONCLUSION": "36",
+    "REFERENCES AND APPENDICES": "37"
+  },
+  "total_pdf_pages": 48,
+  "numbered_pages": 39,
+  "front_matter_pages": 9,
+  "blank_pages": [],
+  "placeholders": [
+    {
+      "token": "[STUDENT NAME]",
+      "pdf_page": 1,
+      "report_page": "Front-1"
+    },
+    {
+      "token": "[ROLL NO]",
+      "pdf_page": 1,
+      "report_page": "Front-1"
+    },
+    {
+      "token": "[BRANCH]",
+      "pdf_page": 1,
+      "report_page": "Front-1"
+    },
+    {
+      "token": "[SEMESTER]",
+      "pdf_page": 1,
+      "report_page": "Front-1"
+    },
+    {
+      "token": "[UNIVERSITY]",
+      "pdf_page": 1,
+      "report_page": "Front-1"
+    },
+    {
+      "token": "[CITY]",
+      "pdf_page": 1,
+      "report_page": "Front-1"
+    },
+    {
+      "token": "[STUDENT NAME]",
+      "pdf_page": 2,
+      "report_page": "Front-2"
+    },
+    {
+      "token": "[BRANCH]",
+      "pdf_page": 2,
+      "report_page": "Front-2"
+    },
+    {
+      "token": "[ROLL NO]",
+      "pdf_page": 2,
+      "report_page": "Front-2"
+    },
+    {
+      "token": "[SEMESTER]",
+      "pdf_page": 2,
+      "report_page": "Front-2"
+    },
+    {
+      "token": "[UNIVERSITY]",
+      "pdf_page": 2,
+      "report_page": "Front-2"
+    },
+    {
+      "token": "[him/her]",
+      "pdf_page": 2,
+      "report_page": "Front-2"
+    },
+    {
+      "token": "[END DATE]",
+      "pdf_page": 2,
+      "report_page": "Front-2"
+    },
+    {
+      "token": "[DURATION]",
+      "pdf_page": 2,
+      "report_page": "Front-2"
+    },
+    {
+      "token": "[DATE]",
+      "pdf_page": 2,
+      "report_page": "Front-2"
+    },
+    {
+      "token": "[UNIVERSITY]",
+      "pdf_page": 3,
+      "report_page": "Front-3"
+    },
+    {
+      "token": "[STUDENT NAME]",
+      "pdf_page": 3,
+      "report_page": "Front-3"
+    },
+    {
+      "token": "[ROLL NO]",
+      "pdf_page": 3,
+      "report_page": "Front-3"
+    },
+    {
+      "token": "[BRANCH]",
+      "pdf_page": 3,
+      "report_page": "Front-3"
+    },
+    {
+      "token": "[UNIVERSITY]",
+      "pdf_page": 3,
+      "report_page": "Front-3"
+    },
+    {
+      "token": "[VERIFY: guide designation and exact laboratory room affiliation]",
+      "pdf_page": 5,
+      "report_page": "Front-5"
+    },
+    {
+      "token": "[CITE: global agricultural water usage and crop loss statistics]",
+      "pdf_page": 10,
+      "report_page": "1"
+    },
+    {
+      "token": "[CITE: precision agriculture review]",
+      "pdf_page": 12,
+      "report_page": "3"
+    },
+    {
+      "token": "[CITE: LLM hallucinations in agricultural advisory]",
+      "pdf_page": 12,
+      "report_page": "3"
+    },
+    {
+      "token": "[CITE: plant pathology blight progression]",
+      "pdf_page": 12,
+      "report_page": "3"
+    },
+    {
+      "token": "[CITE: FAO crop evapotranspiration stages]",
+      "pdf_page": 12,
+      "report_page": "3"
+    },
+    {
+      "token": "[WEEK 1]",
+      "pdf_page": 38,
+      "report_page": "29"
+    },
+    {
+      "token": "[START DATE]",
+      "pdf_page": 38,
+      "report_page": "29"
+    },
+    {
+      "token": "[WEEK 2]",
+      "pdf_page": 38,
+      "report_page": "29"
+    },
+    {
+      "token": "[WEEK 3]",
+      "pdf_page": 38,
+      "report_page": "29"
+    },
+    {
+      "token": "[WEEK 4]",
+      "pdf_page": 38,
+      "report_page": "29"
+    },
+    {
+      "token": "[WEEK 5]",
+      "pdf_page": 38,
+      "report_page": "29"
+    },
+    {
+      "token": "[WEEK 6]",
+      "pdf_page": 38,
+      "report_page": "29"
+    },
+    {
+      "token": "[END DATE]",
+      "pdf_page": 38,
+      "report_page": "29"
+    }
+  ]
+}

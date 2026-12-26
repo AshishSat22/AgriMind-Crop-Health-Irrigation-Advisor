@@ -1,0 +1,37 @@
+{
+  "num_queries": 200,
+  "train_size": 160,
+  "test_size": 40,
+  "intents": [
+    "disease",
+    "crop",
+    "irrigation",
+    "general"
+  ],
+  "cv_accuracy_mean": 0.9812,
+  "cv_f1_macro_mean": 0.9806,
+  "test_accuracy": 1.0,
+  "test_macro_f1": 1.0,
+  "per_intent": {
+    "disease": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "crop": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "irrigation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "general": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  }
+}

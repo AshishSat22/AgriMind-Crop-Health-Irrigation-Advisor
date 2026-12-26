@@ -1,0 +1,42 @@
+{
+  "eval_episodes": 100,
+  "episode_days": 120,
+  "policies": [
+    {
+      "policy": "Fixed Schedule",
+      "mean_reward": 71.27,
+      "std_reward": 66.16,
+      "mean_water_mm": 480.0,
+      "std_water_mm": 0.0,
+      "mean_healthy_day_pct": 42.2,
+      "water_saved_vs_fixed_pct": 0.0
+    },
+    {
+      "policy": "Threshold Rule",
+      "mean_reward": 152.82,
+      "std_reward": 9.91,
+      "mean_water_mm": 388.08,
+      "std_water_mm": 61.76,
+      "mean_healthy_day_pct": 70.81,
+      "water_saved_vs_fixed_pct": 19.15
+    },
+    {
+      "policy": "DQN",
+      "mean_reward": 177.86,
+      "std_reward": 7.92,
+      "mean_water_mm": 386.64,
+      "std_water_mm": 58.9,
+      "mean_healthy_day_pct": 85.65,
+      "water_saved_vs_fixed_pct": 19.45
+    },
+    {
+      "policy": "PPO",
+      "mean_reward": 177.1,
+      "std_reward": 7.73,
+      "mean_water_mm": 383.16,
+      "std_water_mm": 61.48,
+      "mean_healthy_day_pct": 85.16,
+      "water_saved_vs_fixed_pct": 20.17
+    }
+  ]
+}

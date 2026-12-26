@@ -1,0 +1,122 @@
+{
+  "num_notes": 17,
+  "num_chunks": 33,
+  "embedding_dim": 384,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 3,
+  "num_eval_queries": 10,
+  "recall_at_3": 1.0,
+  "mrr_at_3": 0.95,
+  "details": [
+    {
+      "query": "How do I treat concentric brown rings on tomato leaves?",
+      "expected": "tomato_early_blight.md",
+      "retrieved": [
+        "tomato_early_blight.md",
+        "tomato_bacterial_spot.md",
+        "tomato_late_blight.md"
+      ],
+      "top_score": 0.6873,
+      "hit": true
+    },
+    {
+      "query": "White fuzzy sporulation under tomato leaves in cool wet weather",
+      "expected": "tomato_late_blight.md",
+      "retrieved": [
+        "tomato_late_blight.md",
+        "tomato_early_blight.md",
+        "tomato_bacterial_spot.md"
+      ],
+      "top_score": 0.6748,
+      "hit": true
+    },
+    {
+      "query": "Copper bactericide spray for small black specks on tomato",
+      "expected": "tomato_bacterial_spot.md",
+      "retrieved": [
+        "tomato_bacterial_spot.md",
+        "tomato_early_blight.md",
+        "tomato_early_blight.md"
+      ],
+      "top_score": 0.6751,
+      "hit": true
+    },
+    {
+      "query": "Cinnamon brown orange rust pustules on maize corn leaves",
+      "expected": "corn_common_rust.md",
+      "retrieved": [
+        "corn_common_rust.md",
+        "corn_healthy_care.md",
+        "tropical_fruit_care.md"
+      ],
+      "top_score": 0.7984,
+      "hit": true
+    },
+    {
+      "query": "Hilling soil over potato tubers and managing early blight",
+      "expected": "potato_blight_care.md",
+      "retrieved": [
+        "potato_healthy_care.md",
+        "potato_blight_care.md",
+        "potato_blight_care.md"
+      ],
+      "top_score": 0.6942,
+      "hit": true
+    },
+    {
+      "query": "Alternate wetting and drying irrigation for paddy rice",
+      "expected": "rice_cultivation.md",
+      "retrieved": [
+        "rice_cultivation.md",
+        "rice_cultivation.md",
+        "precision_irrigation_guide.md"
+      ],
+      "top_score": 0.7255,
+      "hit": true
+    },
+    {
+      "query": "Moisture threshold and skipping irrigation before rain",
+      "expected": "precision_irrigation_guide.md",
+      "retrieved": [
+        "precision_irrigation_guide.md",
+        "precision_irrigation_guide.md",
+        "rice_cultivation.md"
+      ],
+      "top_score": 0.5983,
+      "hit": true
+    },
+    {
+      "query": "How to raise acidic soil pH with agricultural lime",
+      "expected": "soil_npk_ph_guide.md",
+      "retrieved": [
+        "soil_npk_ph_guide.md",
+        "rice_cultivation.md",
+        "orchard_apple_grape_care.md"
+      ],
+      "top_score": 0.5842,
+      "hit": true
+    },
+    {
+      "query": "Rhizobium nitrogen fixation in chickpea and lentil",
+      "expected": "legume_pulse_care.md",
+      "retrieved": [
+        "legume_pulse_care.md",
+        "legume_pulse_care.md",
+        "corn_healthy_care.md"
+      ],
+      "top_score": 0.6547,
+      "hit": true
+    },
+    {
+      "query": "High potassium requirement for grapes and apples",
+      "expected": "orchard_apple_grape_care.md",
+      "retrieved": [
+        "orchard_apple_grape_care.md",
+        "specialty_crops_care.md",
+        "orchard_apple_grape_care.md"
+      ],
+      "top_score": 0.6455,
+      "hit": true
+    }
+  ]
+}
